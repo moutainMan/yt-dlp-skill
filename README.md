@@ -6,7 +6,7 @@
 ```bash
 mkdir -p ~/.claude/skills/yt-dlp
 cp SKILL.md ~/.claude/skills/yt-dlp/
-
+```
 
 ## 使用方法
 安装后，当你执行以下操作时，Claude Code 会自动使用此技能（或者第一次使用时，告诉Claude使用yt-dlp这个skill）：
